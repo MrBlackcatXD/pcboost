@@ -1,0 +1,15 @@
+# Build output
+*.exe
+*.pdb
+bin/
+obj/
+dist/
+build_log.txt
+*.log
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+Thumbs.db
+.DS_Store
